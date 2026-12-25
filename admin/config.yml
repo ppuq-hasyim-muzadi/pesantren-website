@@ -43,6 +43,7 @@ collections:
     format: "frontmatter"
     fields:
       - { label: "Judul Berita", name: "title", widget: "string" }
+      - { label: "Subjudul", name: "subjudul", widget: "string", required: false, hint: "Opsional. Tampil lebih kecil di bawah judul" }
       - { label: "Kategori", name: "kategori", widget: "select", options: ["Kegiatan", "Prestasi", "Pengumuman", "Kerja Sama", "Amaliyah Aswaja", "Publikasi PPUQHM"], default: "Kegiatan" }
       - { label: "Tanggal", name: "tanggal", widget: "datetime", type: "date", format: "YYYY-MM-DD", default: "{{now}}" }
       - { label: "Lokasi", name: "lokasi", widget: "string", default: "Kuala Kencana, Papua Tengah", required: false }

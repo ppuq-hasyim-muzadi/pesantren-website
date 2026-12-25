@@ -36,6 +36,7 @@
     .article-header{margin-top:64px;padding:60px 2rem 40px;background:var(--hijau);text-align:center}
     .article-cat{display:inline-block;background:rgba(255,255,255,.1);color:var(--emas2);font-size:11px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;padding:5px 16px;border-radius:20px;margin-bottom:1rem}
     .article-header h1{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:700;color:#fff;margin-bottom:.75rem;max-width:800px;margin-left:auto;margin-right:auto;line-height:1.3}
+    .article-sub{font-size:clamp(1rem,2vw,1.25rem);font-weight:400;color:rgba(255,255,255,.88);max-width:720px;margin:0 auto 1rem;line-height:1.5}
     .article-meta{display:flex;justify-content:center;align-items:center;gap:1rem;font-size:13px;color:rgba(255,255,255,.7);flex-wrap:wrap}
 
     .article-img-wrap{max-width:900px;margin:-40px auto 0;padding:0 2rem;position:relative;z-index:2}
@@ -98,7 +99,7 @@
 
 <div class="article-header">
   <span class="article-cat">{{kategori}}</span>
-  <h1>{{judul}}</h1>
+  <h1>{{judul}}</h1>{{subjudul}}
   <div class="article-meta">
     <span>📅 {{tanggal}}</span>{{lokasi}}
   </div>

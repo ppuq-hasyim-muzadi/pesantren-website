@@ -43,6 +43,7 @@ for (const b of berita) {
   const galeri = (b.galeri ?? []).filter((g) => g?.image);
   const isi = {
     judul: esc(b.title),
+    subjudul: b.subjudul ? `\n  <p class="article-sub">${esc(b.subjudul)}</p>` : '',
     deskripsi: esc(b.deskripsi),
     url,
     gambar_url: esc(gambar),

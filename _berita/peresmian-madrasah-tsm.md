@@ -1,5 +1,6 @@
 ---
-title: Menanam di Bulan Rajab, Membangun Generasi Qur’ani di Bumi Cenderawasih
+title: Peresmian Madrasah Diniyah Takmiliyah (MDT) Ulumul Qur’an Hasyim Muzadi
+subjudul: Menanam di Bulan Rajab, Membangun Generasi Qur’ani di Bumi Cenderawasih
 kategori: Kegiatan
 tanggal: 2026-12-19
 lokasi: Masjid Darul Muttaqin TSM, Kuala Kencana

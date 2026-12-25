@@ -69,6 +69,12 @@
 
   <!-- Berita: artikel-artikel individu (urutan terbaru ke terlama) -->
 <!-- BERITA-ADMIN:MULAI -->
+  <url>
+    <loc>https://santripapua.com/berita-peresmian-madrasah-tsm</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 <!-- BERITA-ADMIN:SELESAI -->
   <url>
     <loc>https://santripapua.com/berita-7</loc>

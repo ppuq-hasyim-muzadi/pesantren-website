@@ -20,3 +20,11 @@ Thumbs.db
 
 # Original large assets (jika masih ada)
 *.pdf
+
+
+# Sumber berita & skrip (yang tayang adalah halaman HTML hasilnya)
+_berita
+_galeri
+.github
+scripts
+node_modules

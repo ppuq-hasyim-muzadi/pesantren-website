@@ -1,0 +1,31 @@
+name: Buat halaman berita
+on:
+  push:
+    branches: [main]
+    paths: ['_berita/**', 'scripts/**', '.github/workflows/berita.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: berita
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock --ignore-scripts marked@18.4.4 js-yaml@5.6.1
+      - run: node scripts/buat-berita.mjs
+      - name: Simpan halaman
+        run: |
+          rm -rf node_modules
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Perbarui halaman berita dari admin panel"
+          git pull --rebase origin main
+          git push
